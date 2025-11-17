@@ -117,7 +117,7 @@ Comentários claros no código
 
 ## 🖊 Autor
 
-Débora Flaviana da Silva Almeida Martins
+Débora Martins
 
 GitHub: @Debora0Martins
 
